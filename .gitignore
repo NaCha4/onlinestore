@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+# 사이트 데이터베이스와 업로드 사진
+storage/
+# 관리자 비밀번호 등
+.env.local
+# 농가 섭외 자료 (농가 전화번호·대표자 이름 포함). 공개 저장소에 올리지 않는다.
+data/
+progress-report.html
