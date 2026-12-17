@@ -2,7 +2,15 @@
 
 농부가 직접 기른 과일을 소비자에게 직접 보내는 중개 사이트입니다. 사이트 이름 "밭에서온"은 임시이며 `src/lib/format.ts`의 `SITE_NAME` 한 줄로 바꿉니다.
 
-## 실행
+## GitHub Pages 체험 매장
+
+[밭에서온 체험 매장](https://nacha4.github.io/onlinestore/)은 `showcase/`에서 별도로 빌드합니다. 실제 농가, 결제, 배송, 서버 데이터베이스와 연결되지 않습니다. 찜과 장바구니, 체험 주문 내역은 브라우저의 로컬 저장소에만 보관됩니다.
+
+- 설치 후 `npm run dev:demo`로 체험 매장을 열 수 있습니다.
+- 상품, 농가, 후기 등은 `showcase/app/catalog.ts`에 있고 생성한 상품 이미지는 `showcase/public/images/`에 있습니다.
+- `npm run build:demo`는 정적 파일을 `showcase/out/`에 만듭니다. `main`의 데모 관련 파일이 변경되면 GitHub Actions가 저장소 경로를 지정하고 이 폴더만 Pages에 배포합니다.
+
+## 서버 앱 실행
 
 ```
 npm install
