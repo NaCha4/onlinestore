@@ -1,5 +1,6 @@
 node_modules/
 .next/
+showcase/out/
 next-env.d.ts
 *.tsbuildinfo
 # 사이트 데이터베이스와 업로드 사진

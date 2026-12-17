@@ -4,12 +4,18 @@
   "version": "0.1.0",
   "scripts": {
     "dev": "next dev",
+    "dev:demo": "next dev showcase",
+    "build:demo": "next build showcase",
     "build": "next build",
     "start": "next start",
     "outreach": "node scripts/build-outreach.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/noto-serif-kr": "^5.3.2",
+    "@fontsource/parisienne": "^5.3.1",
+    "lucide-react": "^0.577.0",
     "next": "latest",
+    "pretendard": "^1.3.9",
     "react": "latest",
     "react-dom": "latest"
   },
